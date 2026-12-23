@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohitchandwai.github.io/portfolio/sitemap.xml
