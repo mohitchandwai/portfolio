@@ -3,10 +3,35 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Mohit Chandwani — Cloud & Full-Stack Developer | Freelance</title>
-<meta name="description" content="Cloud and full-stack developer from Agra. Websites, AR menus and cloud backends for businesses. Founder of Mother's Care."/>
-<meta property="og:title" content="Mohit Chandwani — Cloud & Full-Stack Developer"/>
-<meta property="og:description" content="Websites, AR menus and cloud backends for businesses."/>
+<title>Mohit Chandwani | Cloud &amp; DevOps Engineer | AWS, Docker, CI/CD</title>
+<meta name="description" content="Mohit Chandwani is a Cloud &amp; DevOps Engineer and B.Tech CSE student at GLA University. Explore AWS, Docker, CI/CD, cloud projects and UniversalTriage."/>
+<meta name="author" content="Mohit Chandwani"/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="canonical" href="https://mohitchandwai.github.io/portfolio/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://mohitchandwai.github.io/portfolio/"/>
+<meta property="og:title" content="Mohit Chandwani | Cloud &amp; DevOps Engineer"/>
+<meta property="og:description" content="Cloud, DevOps and software engineering portfolio featuring AWS projects, automation and UniversalTriage."/>
+<meta property="og:site_name" content="Mohit Chandwani Portfolio"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Mohit Chandwani | Cloud &amp; DevOps Engineer"/>
+<meta name="twitter:description" content="Explore cloud engineering, DevOps projects, AWS skills and UniversalTriage."/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohit Chandwani",
+  "url": "https://mohitchandwai.github.io/portfolio/",
+  "email": "mailto:chandwanimohit87m@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/mohit-chandwani-2b0b1a225/",
+    "https://github.com/mohitchandwai",
+    "https://universaltriage.in/"
+  ],
+  "jobTitle": "Cloud & DevOps Engineer",
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "GLA University"}
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet"/>
@@ -15,6 +40,9 @@
 :root{--bg:#F7F5F0;--bg2:#EEEAE2;--ink:#1A1814;--ink2:#4A4740;--ink3:#8A8780;--cream:#FBF9F4;--accent:#D4521A;--accent2:#1A5BD4;--border:#D8D4CA;--card:#FFFFFF}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
+a:focus-visible{outline:3px solid var(--accent2);outline-offset:4px}
+.skip-link{position:absolute;left:-9999px;top:8px;background:var(--ink);color:#fff;padding:.7rem 1rem;z-index:1001;border-radius:8px}
+.skip-link:focus{left:8px}
 nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(247,245,240,0.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:0 3rem;height:64px;display:flex;align-items:center;justify-content:space-between}
 .nav-logo{font-family:'Playfair Display',serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;letter-spacing:-0.02em}
 .nav-links{display:flex;gap:2rem;list-style:none;align-items:center}
@@ -111,7 +139,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(247,245,240,
 footer{background:var(--bg);border-top:1px solid var(--border);padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center}
 .footer-logo{font-family:'Playfair Display',serif;font-weight:700}
 .footer-copy{font-size:0.72rem;color:var(--ink3)}
-.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}
+.reveal{opacity:1;transform:translateY(0);transition:opacity .65s ease,transform .65s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.hero-eyebrow-dot{animation:none}}
 @media(max-width:960px){
@@ -128,8 +156,9 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
 </style>
 </head>
 <body>
-<nav>
-  <a href="#hero" class="nav-logo">Mohit Chandwani</a>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<nav aria-label="Main navigation">
+  <a href="#hero" class="nav-logo" aria-label="Mohit Chandwani home">Mohit Chandwani</a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#services">Services</a></li>
@@ -142,9 +171,9 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
 
 <section id="hero">
   <div>
-    <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>Open to Freelance &amp; Full-time</div>
-    <h1 class="hero-name">Cloud<br><em>&amp; Full-Stack</em><br>Developer.</h1>
-    <p class="hero-role">I'm <strong>Mohit Chandwani</strong> from Agra, India. I build websites, AR menus and cloud-native apps for businesses, and I'm the founder of <strong>Mother's Care</strong>, a clinical AI startup.</p>
+    <div class="hero-eyebrow"><span class="hero-eyebrow-dot"></span>Open to Cloud &amp; DevOps Opportunities</div>
+    <h1 class="hero-name">Cloud<br><em>&amp; DevOps</em><br>Engineer.</h1>
+    <p class="hero-role">I'm <strong>Mohit Chandwani</strong>, a Cloud &amp; DevOps-focused B.Tech CSE student at GLA University. I work with AWS, Docker, CI/CD and cloud-native applications. I'm also the Founder of <strong>UniversalTriage</strong>, an AI-assisted healthcare initiative with Mother’s Care as a core part of the platform.</p>
     <div class="hero-actions">
       <a href="https://wa.me/917668352855?text=Hi%20Mohit%2C%20mujhe%20website%20ke%20baare%20me%20baat%20karni%20hai" target="_blank" rel="noopener noreferrer" class="btn-dark">WhatsApp Me</a>
       <a href="#projects" class="btn-outline">View Projects</a>
@@ -181,14 +210,14 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
   </div>
   <div class="about-grid reveal">
     <p class="about-body">
-      I'm a <strong>B.Tech Computer Science student at GLA University</strong> (graduating 2027), specializing in cloud computing. I design cloud-native architectures, build production-grade full-stack apps and automate DevOps workflows.<br><br>
-      I'm the <strong>Founder of Mother's Care</strong> and <strong>Technical Head of the Gloud Club</strong>, where I lead hands-on workshops for 100+ students on cloud, CI/CD and open source.<br><br>
-      I also freelance, building websites, AR experiences and cloud backends for local businesses.
+      I'm a <strong>B.Tech Computer Science student at GLA University</strong> (graduating 2027), specializing in Cloud Computing and Virtualization. My interests include cloud infrastructure, DevOps automation, containerization, CI/CD and backend engineering.<br><br>
+      I'm the <strong>Founder of UniversalTriage</strong>, an AI-assisted healthcare platform, with <strong>Mother’s Care</strong> as a core initiative. I also serve as <strong>Technical Head of the Gloud Club</strong>, contributing to student learning and technical activities.<br><br>
+      I enjoy building practical software systems and collaborating on cloud, automation and web development projects.
     </p>
     <div class="about-facts">
       <div class="fact-row"><span class="fact-key">Location</span><span class="fact-val">Agra, UP, India</span></div>
       <div class="fact-row"><span class="fact-key">University</span><span class="fact-val">GLA University · 2027</span></div>
-      <div class="fact-row"><span class="fact-key">Startup</span><span class="fact-val">Founder, Mother's Care</span></div>
+      <div class="fact-row"><span class="fact-key">Startup</span><span class="fact-val">Founder, UniversalTriage</span></div>
       <div class="fact-row"><span class="fact-key">Club Role</span><span class="fact-val">Technical Head, Gloud Club</span></div>
       <div class="fact-row"><span class="fact-key">LeetCode</span><span class="fact-val">364+ Solved · 1593+</span></div>
       <div class="fact-row"><span class="fact-key">Status</span><span class="fact-val" style="color:var(--accent)">● Available</span></div>
@@ -208,13 +237,13 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
       <div class="skill-icon-wrap icon-orange">🌐</div>
       <div class="skill-title">Business Website</div>
       <ul class="skill-list"><li>Mobile-friendly and fast</li><li>Google pe dikhne layak (SEO basics)</li><li>WhatsApp + call button</li><li>5-7 din me ready</li></ul>
-      <div class="skill-tags"><span class="pill pill-accent">Starting ₹____</span></div>
+      <div class="skill-tags"><span class="pill pill-accent">Custom quote</span></div>
     </div>
     <div class="skill-card">
       <div class="skill-icon-wrap icon-blue">🍽️</div>
       <div class="skill-title">AR / 3D Menu</div>
       <ul class="skill-list"><li>Restaurants ke liye AR menu</li><li>Customer phone se dish 3D me dekhe</li><li>Lead capture form</li></ul>
-      <div class="skill-tags"><span class="pill pill-accent">Starting ₹____</span></div>
+      <div class="skill-tags"><span class="pill pill-accent">Custom quote</span></div>
     </div>
     <div class="skill-card">
       <div class="skill-icon-wrap icon-green">☁️</div>
@@ -236,14 +265,14 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
     <div class="project-card">
       <div>
         <div class="project-badges">
-          <span class="pill pill-accent">AWS Lambda</span><span class="pill pill-blue">Django</span>
-          <span class="pill">Amazon Bedrock</span><span class="pill">Pinecone</span>
+          <span class="pill pill-accent">AWS RDS</span><span class="pill pill-blue">Amazon DynamoDB</span>
+          <span class="pill">AWS Step Functions</span><span class="pill">Multimodal AI</span>
         </div>
-        <h3 class="project-title">Mother's Care — Clinical AI for Pre-Consultation Triage</h3>
-        <p class="project-desc">Cloud-native platform that closes the patient-to-doctor communication gap in India. Patients finish a digital triage in under 90 seconds, and doctors get AI reports pre-coded with ICD-10 before the consultation. Udyam-registered startup, International Ideathon 2026 winner.</p>
+        <h3 class="project-title">UniversalTriage — AI-Assisted Healthcare Platform</h3>
+        <p class="project-desc">Building an AI-assisted healthcare navigation platform designed to help people organise symptom information and prepare for better doctor consultations. The platform follows a hybrid consultation approach to connect patients with doctors. Its technology stack includes AWS RDS, Amazon DynamoDB, AWS Step Functions and multimodal AI capabilities. Mother’s Care is a core initiative under the UniversalTriage brand. Recognised through Udyam registration and winner at International Ideathon 2026.</p>
         <div class="project-metrics">
-          <div class="metric"><div class="metric-val">&lt;90s</div><div class="metric-lbl">Triage</div></div>
-          <div class="metric"><div class="metric-val">ICD-10</div><div class="metric-lbl">Pre-coded Reports</div></div>
+          <div class="metric"><div class="metric-val">AWS</div><div class="metric-lbl">Cloud Services</div></div>
+          <div class="metric"><div class="metric-val">AI</div><div class="metric-lbl">Multimodal</div></div>
           <div class="metric"><div class="metric-val">2026</div><div class="metric-lbl">Ideathon Winner</div></div>
         </div>
       </div>
@@ -306,7 +335,7 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
     <div class="skill-card">
       <div class="skill-icon-wrap icon-orange">☁️</div>
       <div class="skill-title">Cloud &amp; DevOps</div>
-      <ul class="skill-list"><li>AWS: Elastic Beanstalk, S3, DynamoDB, Lambda</li><li>Google Cloud Platform</li><li>Oracle Cloud Infrastructure</li><li>Docker &amp; Kubernetes</li><li>CI/CD with GitHub Actions</li></ul>
+      <ul class="skill-list"><li>AWS: RDS, DynamoDB, Step Functions, S3, Elastic Beanstalk</li><li>Google Cloud Platform</li><li>Oracle Cloud Infrastructure</li><li>Docker &amp; Kubernetes</li><li>CI/CD with GitHub Actions</li></ul>
     </div>
     <div class="skill-card">
       <div class="skill-icon-wrap icon-blue">⚙️</div>
@@ -316,7 +345,7 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
     <div class="skill-card">
       <div class="skill-icon-wrap icon-green">🧠</div>
       <div class="skill-title">AI &amp; Core Engineering</div>
-      <ul class="skill-list"><li>LLM integrations (Amazon Bedrock)</li><li>Generative AI (Oracle &amp; GCP certified)</li><li>Data Structures &amp; Algorithms</li><li>Real-time data processing</li></ul>
+      <ul class="skill-list"><li>Multimodal AI integrations</li><li>Generative AI (Oracle &amp; GCP certified)</li><li>Data Structures &amp; Algorithms</li><li>Real-time data processing</li></ul>
     </div>
   </div>
 </div>
@@ -332,11 +361,12 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
     <div class="exp-item">
       <div class="exp-date">Present</div>
       <div>
-        <div class="exp-role">Founder &amp; Cloud-AI Architect</div>
-        <div class="exp-company">Mother's Care · Udyam-registered MedTech startup</div>
+        <div class="exp-role">Founder</div>
+        <div class="exp-company">UniversalTriage · AI-assisted healthcare platform</div>
         <ul class="exp-bullets">
-          <li>Architect a cloud-native clinical AI platform on <span class="exp-highlight">AWS Lambda, Amazon Bedrock and Pinecone</span> for pre-consultation triage in India.</li>
-          <li>Won the <span class="exp-highlight">International Ideathon 2026</span> among 200+ global startups.</li>
+          <li>Leading the development of an AI-assisted healthcare platform focused on structured symptom information and better-prepared doctor consultations.</li>
+          <li>Working with <span class="exp-highlight">AWS RDS, Amazon DynamoDB, AWS Step Functions and multimodal AI capabilities</span> as part of the platform technology stack.</li>
+          <li>UniversalTriage was recognised as a winner at the <span class="exp-highlight">International Ideathon 2026</span>; Mother’s Care is a core initiative under the brand.</li>
         </ul>
       </div>
     </div>
@@ -389,7 +419,7 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
     <div>
       <div class="section-tag">Let's work together</div>
       <h2 class="section-title">Ready to build<br><em>something great.</em></h2>
-      <p class="contact-sub">Need a website, an AR menu or a cloud backend for your business? Message me on WhatsApp and I'll reply with a plan and a quote. I'm also open to internships and full-time roles.</p>
+      <p class="contact-sub">Looking for help with a cloud, DevOps, automation or web development project? Get in touch to discuss your requirements. I’m also open to internships, entry-level Cloud/DevOps roles and full-time opportunities.</p>
       <a href="https://wa.me/917668352855?text=Hi%20Mohit%2C%20mujhe%20website%20ke%20baare%20me%20baat%20karni%20hai" target="_blank" rel="noopener noreferrer" class="btn-light">Chat on WhatsApp</a>
     </div>
     <div class="contact-links">
@@ -401,15 +431,19 @@ footer{padding:1.5rem;flex-direction:column;gap:0.5rem;text-align:center}}
   </div>
 </div>
 </section>
+</main>
 
 <footer>
   <div class="footer-logo">Mohit Chandwani</div>
-  <div class="footer-copy">© 2026 · Agra, UP, India</div>
+  <div class="footer-copy">© <span id="year"></span> · Agra, UP, India</div>
 </footer>
 
 <script>
-const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}})},{threshold:0.1});
-document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+if ('IntersectionObserver' in window) {
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}})},{threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+} else { document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')); }
+document.getElementById('year').textContent = new Date().getFullYear();
 const links=document.querySelectorAll('.nav-links a'),secs=document.querySelectorAll('section[id]');
 window.addEventListener('scroll',()=>{let c='';secs.forEach(s=>{if(scrollY>=s.offsetTop-80)c=s.id});
 links.forEach(l=>l.style.color=l.getAttribute('href')==='#'+c&&!l.classList.contains('nav-hire')?'var(--accent)':'')});
